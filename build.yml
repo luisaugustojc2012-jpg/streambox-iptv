@@ -24,10 +24,10 @@ jobs:
           gradle-version: "8.7"
 
       - name: Compilar APK
-        run: gradle :app:assembleRelease --no-daemon --stacktrace
+        run: gradle assembleRelease --no-daemon --stacktrace
 
       - name: Renomear APK
-        run: cp app/build/outputs/apk/release/app-release.apk StreamBox.apk
+        run: cp build/outputs/apk/release/app-release.apk StreamBox.apk
 
       - uses: actions/upload-artifact@v4
         with:
